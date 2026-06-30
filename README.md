@@ -75,7 +75,6 @@ Szczegółowa dokumentacja architektury serwera, pluginów i konfiguracji:
 | [`developers/main.md`](developers/main.md) | 🏗️ Architektura serwera — host, stos, kopia zapasowa |
 | [`developers/plugins.md`](developers/plugins.md) | 🔌 Pełny indeks pluginów z opisami |
 | [`developers/modes.md`](developers/modes.md) | 🎯 Tryby gry i progresja |
-| [`developers/rules.md`](developers/rules.md) | ⚖️ Regulamin serwera |
 | [`developers/spawn.md`](developers/spawn.md) | 🏠 Spawn i granica świata |
 | [`dlagraczy/teamy.md`](dlagraczy/teamy.md) | 🏠 Lista drużyn |
 | [`dlagraczy/events.md`](dlagraczy/events.md) | 🎪 Wydarzenia na serwerze |
